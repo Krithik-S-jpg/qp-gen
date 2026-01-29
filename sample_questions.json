@@ -1,0 +1,152 @@
+[
+  {
+    "subject": "Mathematics",
+    "question_text": "What is the derivative of x^2?",
+    "marks": 2,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the limit of (x^2 - 1)/(x - 1) as x approaches 1.",
+    "marks": 2,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Evaluate the integral of cos(x) from 0 to π/2.",
+    "marks": 2,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "medium"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "What is the second derivative of e^x?",
+    "marks": 2,
+    "unit": "Unit 2: Functions",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the critical points of f(x) = x^3 - 3x.",
+    "marks": 2,
+    "unit": "Unit 2: Functions",
+    "difficulty": "medium"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "What is the domain of the function f(x) = 1/(x-2)?",
+    "marks": 2,
+    "unit": "Unit 2: Functions",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Solve for x: 2^x = 8",
+    "marks": 2,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Factor the expression x^2 - 5x + 6.",
+    "marks": 2,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "medium"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Simplify (a^2 + b^2)/(a + b).",
+    "marks": 2,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "medium"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "What is the sum of the roots of x^2 - 4x + 3 = 0?",
+    "marks": 2,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "easy"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Solve the differential equation dy/dx = 2x with initial condition y(0) = 1.",
+    "marks": 10,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "medium",
+    "or_group": "group1"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the area under the curve y = x^2 from x = 0 to x = 2.",
+    "marks": 10,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "medium",
+    "or_group": "group1"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Determine the convergence of the series Σ(1/n^2) from n=1 to infinity.",
+    "marks": 10,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "hard",
+    "or_group": "group2"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Prove that the sum of an arithmetic progression with n terms is n(a1 + an)/2.",
+    "marks": 10,
+    "unit": "Unit 1: Calculus",
+    "difficulty": "hard",
+    "or_group": "group2"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Analyze the behavior of f(x) = x^3 - 3x + 2, including critical points, inflection points, and sketch the curve.",
+    "marks": 10,
+    "unit": "Unit 2: Functions",
+    "difficulty": "hard",
+    "or_group": "group3"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the inverse of the function f(x) = (2x + 1)/(x - 3) and verify your answer.",
+    "marks": 10,
+    "unit": "Unit 2: Functions",
+    "difficulty": "hard",
+    "or_group": "group3"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Solve the system of linear equations: 2x + y = 5, x - y = 1.",
+    "marks": 10,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "easy",
+    "or_group": "group4"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the roots of the quadratic equation 3x^2 - 7x + 2 = 0 using the quadratic formula.",
+    "marks": 10,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "easy",
+    "or_group": "group4"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Solve for x and y: 3x + 2y = 12, 2x - y = 3 using matrix method.",
+    "marks": 10,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "medium",
+    "or_group": "group5"
+  },
+  {
+    "subject": "Mathematics",
+    "question_text": "Find the eigenvalues and eigenvectors of the matrix [[2, 1], [1, 2]].",
+    "marks": 10,
+    "unit": "Unit 3: Algebra",
+    "difficulty": "medium",
+    "or_group": "group5"
+  }
+]
